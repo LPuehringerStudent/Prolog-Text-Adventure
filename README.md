@@ -47,5 +47,4 @@ gprolog --init-goal "['main.pl'], start"
 - `story/epics.md` — Implementation roadmap with acceptance criteria
 
 ## License
-
-[Your license here]
+MIT
